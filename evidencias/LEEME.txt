@@ -1,0 +1,1 @@
+Capturas reales de los archivos abiertos en VS Code: codigo-java.png y codigo-javascript.png. Añade capturas de la consola integrada, el repositorio publicado, el pull y el historial de tres commits cuando completes esos pasos.
